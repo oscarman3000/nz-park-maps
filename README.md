@@ -1,7 +1,8 @@
 # NZ park maps
 
 Detailed maps of New Zealand parks for the Bushline app, which downloads them from here (Settings, Map store). `catalogue.json` lists them.
-Written by `race/make_store.py` in nz-map-maker: don't edit anything here by hand.
+Written by `race/make_store.py` in nz-map-maker: don't edit anything here by hand, except `services.json`.
+Phones look at that file once a day: `false` stops the app using OpenStreetMap's place search or walking routes, should OpenStreetMap ask.
 
 **Test maps.** Nobody has checked them on the ground, and they don't show where you are allowed to walk or drive.
 
