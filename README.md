@@ -9,11 +9,11 @@ Written by `race/make_store.py` in nz-map-maker: don't edit anything here by han
 | --- | --- |
 | Arthur's Pass, Arthur's Pass village, Canterbury | LINZ, West Coast Regional Council and Environment Canterbury, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths) |
 | Barge Park, Whangārei, Northland | LINZ and Northland Regional Council, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths) |
-| Mount Holdsworth, Tararua Range, Wairarapa | LINZ and Greater Wellington Regional Council, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths) |
+| Mount Holdsworth, Tararua Range, Wellington and Wairarapa | LINZ and Greater Wellington Regional Council, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths) |
 | Parihaka, Whangārei, Northland | LINZ and Northland Regional Council, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths) |
 | Pouto Dunes, Pouto Peninsula, Northland | LINZ, Northland Regional Council and NIWA, CC BY 4.0 |
 | Pouto Forest, Pouto Peninsula, Northland | LINZ, Northland Regional Council and NIWA, CC BY 4.0 |
-| Rangiwahia, Ruahine Range, Manawatū | LINZ, Horizons Regional Council, Regional Software Holdings Limited and Manawatū-Whanganui LASS, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths) |
+| Rangiwahia, Ruahine Range, Manawatū-Whanganui | LINZ, Horizons Regional Council, Regional Software Holdings Limited and Manawatū-Whanganui LASS, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths) |
 
 - `*-paths.pmtiles` are © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, under the
   [Open Database Licence](https://opendatacommons.org/licenses/odbl/1-0/).

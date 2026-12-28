@@ -4,7 +4,8 @@
   {
    "id": "arthurs-pass",
    "name": "Arthur's Pass",
-   "region": "Arthur's Pass village, Canterbury",
+   "region": "Canterbury",
+   "place": "Arthur's Pass village",
    "about": "The village, the railway and the bush and tops around it.",
    "bounds": [
     171.531116,
@@ -32,7 +33,8 @@
   {
    "id": "barge-park",
    "name": "Barge Park",
-   "region": "Whangārei, Northland",
+   "region": "Northland",
+   "place": "Whangārei",
    "about": "Bush and rough farmland with small unmarked tracks.",
    "bounds": [
     174.2604815,
@@ -60,7 +62,8 @@
   {
    "id": "mount-holdsworth",
    "name": "Mount Holdsworth",
-   "region": "Tararua Range, Wairarapa",
+   "region": "Wellington and Wairarapa",
+   "place": "Tararua Range",
    "about": "Tramping tracks from the bush edge up to the tops.",
    "bounds": [
     175.4022032,
@@ -88,7 +91,8 @@
   {
    "id": "parihaka",
    "name": "Parihaka",
-   "region": "Whangārei, Northland",
+   "region": "Northland",
+   "place": "Whangārei",
    "about": "Bush walks on the hill above the city.",
    "bounds": [
     174.3242532,
@@ -116,7 +120,8 @@
   {
    "id": "pouto-dunes",
    "name": "Pouto Dunes",
-   "region": "Pouto Peninsula, Northland",
+   "region": "Northland",
+   "place": "Pouto Peninsula",
    "about": "Dunes, lakes and beach at the south end, with 4WD tracks.",
    "bounds": [
     174.0161994,
@@ -138,7 +143,8 @@
   {
    "id": "pouto-forest",
    "name": "Pouto Forest",
-   "region": "Pouto Peninsula, Northland",
+   "region": "Northland",
+   "place": "Pouto Peninsula",
    "about": "Pine forest and farmland north of the dunes, with 4WD tracks.",
    "bounds": [
     173.993117,
@@ -160,7 +166,8 @@
   {
    "id": "rangiwahia",
    "name": "Rangiwahia",
-   "region": "Ruahine Range, Manawatū",
+   "region": "Manawatū-Whanganui",
+   "place": "Ruahine Range",
    "about": "Alpine bush and tussock.",
    "bounds": [
     175.9950253,
