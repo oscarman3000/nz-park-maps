@@ -1,0 +1,189 @@
+{
+ "format": "nz-map-store",
+ "maps": [
+  {
+   "id": "arthurs-pass",
+   "name": "Arthur's Pass",
+   "region": "Arthur's Pass village, Canterbury",
+   "about": "The village, the railway and the bush and tops around it.",
+   "bounds": [
+    171.531116,
+    -42.9630678,
+    171.574744,
+    -42.9310175
+   ],
+   "updated": "2026-12-28",
+   "credit": "LINZ, West Coast Regional Council and Environment Canterbury, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths)",
+   "files": [
+    {
+     "file": "arthurs-pass.pmtiles",
+     "name": "Arthur's Pass",
+     "bytes": 4977039,
+     "sha256": "25045a001d3148d2f7c6b7919cf75425f1d5b382a963c11972a25bc30860d982"
+    },
+    {
+     "file": "arthurs-pass-paths.pmtiles",
+     "name": "Arthur's Pass paths (OpenStreetMap)",
+     "bytes": 29934,
+     "sha256": "6746aa935ff7ada63e5fff3f6ea1746c95b12dd473ca5b7017cf539346aba9ad"
+    }
+   ]
+  },
+  {
+   "id": "barge-park",
+   "name": "Barge Park",
+   "region": "Whangārei, Northland",
+   "about": "Bush and rough farmland with small unmarked tracks.",
+   "bounds": [
+    174.2604815,
+    -35.7450124,
+    174.2851198,
+    -35.724924
+   ],
+   "updated": "2026-12-28",
+   "credit": "LINZ and Northland Regional Council, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths)",
+   "files": [
+    {
+     "file": "barge-park.pmtiles",
+     "name": "Barge Park",
+     "bytes": 1027152,
+     "sha256": "54aa2d25e14546024af88529ede8beeecc1c7dd34a58b6637ff21b20bb9441a9"
+    },
+    {
+     "file": "barge-park-paths.pmtiles",
+     "name": "Barge Park paths (OpenStreetMap)",
+     "bytes": 9595,
+     "sha256": "aec19e317dded66ca072372fd3e8200bf28f9f583473dffecd2a5cc8b6942d3c"
+    }
+   ]
+  },
+  {
+   "id": "mount-holdsworth",
+   "name": "Mount Holdsworth",
+   "region": "Tararua Range, Wairarapa",
+   "about": "Tramping tracks from the bush edge up to the tops.",
+   "bounds": [
+    175.4022032,
+    -40.9113526,
+    175.4875278,
+    -40.8465907
+   ],
+   "updated": "2026-12-28",
+   "credit": "LINZ and Greater Wellington Regional Council, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths)",
+   "files": [
+    {
+     "file": "mount-holdsworth.pmtiles",
+     "name": "Mount Holdsworth",
+     "bytes": 13595505,
+     "sha256": "e0c0e8d021f59813ebc520492de609e1b2c03cd79902d50d96daae7f31b39c0a"
+    },
+    {
+     "file": "mount-holdsworth-paths.pmtiles",
+     "name": "Mount Holdsworth paths (OpenStreetMap)",
+     "bytes": 13381,
+     "sha256": "d9456a6e539233f5a1317bb5ddb09ee4a302434e9634401b190fc85489b428f6"
+    }
+   ]
+  },
+  {
+   "id": "parihaka",
+   "name": "Parihaka",
+   "region": "Whangārei, Northland",
+   "about": "Bush walks on the hill above the city.",
+   "bounds": [
+    174.3242532,
+    -35.723591,
+    174.3488999,
+    -35.7034904
+   ],
+   "updated": "2026-12-28",
+   "credit": "LINZ and Northland Regional Council, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths)",
+   "files": [
+    {
+     "file": "parihaka.pmtiles",
+     "name": "Parihaka",
+     "bytes": 1283360,
+     "sha256": "059ee8cb2c5e8b714f080800caf44887c13c63e534c6cd1204b31e2b54a1c2a4"
+    },
+    {
+     "file": "parihaka-paths.pmtiles",
+     "name": "Parihaka paths (OpenStreetMap)",
+     "bytes": 18991,
+     "sha256": "547301f6256dc1671c074d13560fd6590a9af4da2171808e4a00a81cffdcb563"
+    }
+   ]
+  },
+  {
+   "id": "pouto-dunes",
+   "name": "Pouto Dunes",
+   "region": "Pouto Peninsula, Northland",
+   "about": "Dunes, lakes and beach at the south end, with 4WD tracks.",
+   "bounds": [
+    174.0161994,
+    -36.3982319,
+    174.1842634,
+    -36.3335963
+   ],
+   "updated": "2026-12-28",
+   "credit": "LINZ, Northland Regional Council and NIWA, CC BY 4.0",
+   "files": [
+    {
+     "file": "pouto-dunes.pmtiles",
+     "name": "Pouto Dunes",
+     "bytes": 8734801,
+     "sha256": "1f4c6cc5e3dd178822d9a9ba657dc25d87445fbc690338727bbf922aa49dce43"
+    }
+   ]
+  },
+  {
+   "id": "pouto-forest",
+   "name": "Pouto Forest",
+   "region": "Pouto Peninsula, Northland",
+   "about": "Pine forest and farmland north of the dunes, with 4WD tracks.",
+   "bounds": [
+    173.993117,
+    -36.3353215,
+    174.1721674,
+    -36.2706109
+   ],
+   "updated": "2026-12-28",
+   "credit": "LINZ, Northland Regional Council and NIWA, CC BY 4.0",
+   "files": [
+    {
+     "file": "pouto-forest.pmtiles",
+     "name": "Pouto Forest",
+     "bytes": 11261203,
+     "sha256": "7cf0f79db3e19554c8c1b960bc8bd5a7213ca0ba9f02e6e25e6a3929b6a06bf0"
+    }
+   ]
+  },
+  {
+   "id": "rangiwahia",
+   "name": "Rangiwahia",
+   "region": "Ruahine Range, Manawatū",
+   "about": "Alpine bush and tussock.",
+   "bounds": [
+    175.9950253,
+    -39.9085036,
+    176.0544208,
+    -39.8844854
+   ],
+   "updated": "2026-12-28",
+   "credit": "LINZ, Horizons Regional Council, Regional Software Holdings Limited and Manawatū-Whanganui LASS, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths)",
+   "files": [
+    {
+     "file": "rangiwahia.pmtiles",
+     "name": "Rangiwahia",
+     "bytes": 3686344,
+     "sha256": "07a3b93af2e15e882999df6ff1e74e69ad60c2b71b6eb789d04593c75b37dbaa"
+    },
+    {
+     "file": "rangiwahia-paths.pmtiles",
+     "name": "Rangiwahia paths (OpenStreetMap)",
+     "bytes": 5692,
+     "sha256": "b18ff16e3f5017e429791164b55717d29ee74009076eae2ae10b13e57bb4dc79"
+    }
+   ]
+  }
+ ]
+}
