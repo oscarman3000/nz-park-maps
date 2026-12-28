@@ -43,13 +43,13 @@
     -35.724924
    ],
    "updated": "2026-12-28",
-   "credit": "LINZ and Northland Regional Council, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths)",
+   "credit": "LINZ, Northland Regional Council and NIWA, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths)",
    "files": [
     {
      "file": "barge-park.pmtiles",
      "name": "Barge Park",
-     "bytes": 1027823,
-     "sha256": "285149c659ade498ee641ea857ea8abe2166ced53d1d3b319b751726d25ae7b5"
+     "bytes": 1027829,
+     "sha256": "e696a2b36991ff948278b96484e8c40359b36c1524a3689a458bb3000ec5a80a"
     },
     {
      "file": "barge-park-paths.pmtiles",
@@ -101,13 +101,13 @@
     -35.7034904
    ],
    "updated": "2026-12-28",
-   "credit": "LINZ and Northland Regional Council, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths)",
+   "credit": "LINZ, Northland Regional Council and NIWA, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths)",
    "files": [
     {
      "file": "parihaka.pmtiles",
      "name": "Parihaka",
-     "bytes": 1283926,
-     "sha256": "de4a84e4fc8b747096f92cf45ab2b965e39932d40b1a5ef9d3c91a0f72fb822c"
+     "bytes": 1283932,
+     "sha256": "f36a0e8199e4c82a483cdc29e556df5d127e4f0e4905410847263362fd870817"
     },
     {
      "file": "parihaka-paths.pmtiles",
@@ -130,13 +130,13 @@
     -36.3335963
    ],
    "updated": "2026-12-28",
-   "credit": "LINZ, Northland Regional Council and NIWA, CC BY 4.0",
+   "credit": "LINZ, Regional Software Holdings Limited and NIWA, CC BY 4.0",
    "files": [
     {
      "file": "pouto-dunes.pmtiles",
      "name": "Pouto Dunes",
-     "bytes": 8742344,
-     "sha256": "27599377a9a15338d7ccbe36b0ee3f082cc93e5c72b9df785797ed7d5afbac0f"
+     "bytes": 8742351,
+     "sha256": "a46dba449637aa6edd39e8338f471ccfa679b532f77f59fe121274e1edf20cee"
     }
    ]
   },
@@ -153,13 +153,13 @@
     -36.2706109
    ],
    "updated": "2026-12-28",
-   "credit": "LINZ, Northland Regional Council and NIWA, CC BY 4.0",
+   "credit": "LINZ, Regional Software Holdings Limited and NIWA, CC BY 4.0",
    "files": [
     {
      "file": "pouto-forest.pmtiles",
      "name": "Pouto Forest",
-     "bytes": 11275206,
-     "sha256": "2181a371e47b6b53f43ecd1befedeba6358555db33cd502789e9b408a036b13d"
+     "bytes": 11275213,
+     "sha256": "0a48982f70c71c673b3b65570da4aa1a2a3631111857b2964827e244bda8ac17"
     }
    ]
   },
