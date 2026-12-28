@@ -19,8 +19,8 @@
     {
      "file": "arthurs-pass.pmtiles",
      "name": "Arthur's Pass",
-     "bytes": 4977039,
-     "sha256": "25045a001d3148d2f7c6b7919cf75425f1d5b382a963c11972a25bc30860d982"
+     "bytes": 4977344,
+     "sha256": "236271e77d72e92e93a38c5a85f74d72be3c74e8ff03d80c3a57cd5f2f3adcb8"
     },
     {
      "file": "arthurs-pass-paths.pmtiles",
@@ -48,8 +48,8 @@
     {
      "file": "barge-park.pmtiles",
      "name": "Barge Park",
-     "bytes": 1027152,
-     "sha256": "54aa2d25e14546024af88529ede8beeecc1c7dd34a58b6637ff21b20bb9441a9"
+     "bytes": 1027823,
+     "sha256": "285149c659ade498ee641ea857ea8abe2166ced53d1d3b319b751726d25ae7b5"
     },
     {
      "file": "barge-park-paths.pmtiles",
@@ -106,8 +106,8 @@
     {
      "file": "parihaka.pmtiles",
      "name": "Parihaka",
-     "bytes": 1283360,
-     "sha256": "059ee8cb2c5e8b714f080800caf44887c13c63e534c6cd1204b31e2b54a1c2a4"
+     "bytes": 1283926,
+     "sha256": "de4a84e4fc8b747096f92cf45ab2b965e39932d40b1a5ef9d3c91a0f72fb822c"
     },
     {
      "file": "parihaka-paths.pmtiles",
@@ -135,8 +135,8 @@
     {
      "file": "pouto-dunes.pmtiles",
      "name": "Pouto Dunes",
-     "bytes": 8734801,
-     "sha256": "1f4c6cc5e3dd178822d9a9ba657dc25d87445fbc690338727bbf922aa49dce43"
+     "bytes": 8742344,
+     "sha256": "27599377a9a15338d7ccbe36b0ee3f082cc93e5c72b9df785797ed7d5afbac0f"
     }
    ]
   },
@@ -158,8 +158,8 @@
     {
      "file": "pouto-forest.pmtiles",
      "name": "Pouto Forest",
-     "bytes": 11261203,
-     "sha256": "7cf0f79db3e19554c8c1b960bc8bd5a7213ca0ba9f02e6e25e6a3929b6a06bf0"
+     "bytes": 11275206,
+     "sha256": "2181a371e47b6b53f43ecd1befedeba6358555db33cd502789e9b408a036b13d"
     }
    ]
   },
