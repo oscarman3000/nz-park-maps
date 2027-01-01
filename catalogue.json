@@ -191,6 +191,35 @@
      "sha256": "b18ff16e3f5017e429791164b55717d29ee74009076eae2ae10b13e57bb4dc79"
     }
    ]
+  },
+  {
+   "id": "whangarei-heads",
+   "name": "Whangārei Heads",
+   "region": "Northland",
+   "place": "Whangārei",
+   "about": "Coastal bush walks, beaches and volcanic peaks from Reotahi and Mount Manaia to Ocean Beach and Bream Head.",
+   "bounds": [
+    174.4874882,
+    -35.8668188,
+    174.5993931,
+    -35.8023067
+   ],
+   "updated": "2027-01-01",
+   "credit": "LINZ, Regional Software Holdings Limited and NIWA, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths)",
+   "files": [
+    {
+     "file": "whangarei-heads.pmtiles",
+     "name": "Whangārei Heads",
+     "bytes": 7041720,
+     "sha256": "f50a1deb7ef4f1f68ab10d62210ec13a3a539838c4adcfe7b71eaf958f42a716"
+    },
+    {
+     "file": "whangarei-heads-paths.pmtiles",
+     "name": "Whangārei Heads paths (OpenStreetMap)",
+     "bytes": 21177,
+     "sha256": "68b57c58d20db2cdc04cd95d332aa1265120889f9836b8cfb3260e62212a5c7e"
+    }
+   ]
   }
  ]
 }

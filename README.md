@@ -15,6 +15,7 @@ Phones look at that file once a day: `false` stops the app using OpenStreetMap's
 | Pouto Dunes, Pouto Peninsula, Northland | LINZ, Regional Software Holdings Limited and NIWA, CC BY 4.0 |
 | Pouto Forest, Pouto Peninsula, Northland | LINZ, Regional Software Holdings Limited and NIWA, CC BY 4.0 |
 | Rangiwahia, Ruahine Range, Manawatū-Whanganui | LINZ, Horizons Regional Council, Regional Software Holdings Limited and Manawatū-Whanganui LASS, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths) |
+| Whangārei Heads, Whangārei, Northland | LINZ, Regional Software Holdings Limited and NIWA, CC BY 4.0; © OpenStreetMap contributors, ODbL (paths) |
 
 - `*-paths.pmtiles` are © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, under the
   [Open Database Licence](https://opendatacommons.org/licenses/odbl/1-0/).
